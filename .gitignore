@@ -13,3 +13,6 @@ env/
 
 # Streamlit
 .streamlit/
+
+# Production
+prd.md
